@@ -1,12 +1,112 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <body>
-        <nav>
-        <span>voila-bin</span>
-    </nav>
-    <hr>
-    <main>
-       
-    </main>
-    </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voila-Bin</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0f4f8;
+            text-align: center;
+        }
+
+        header {
+            background: #263b55;
+            color: white;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        .container {
+            margin: 100px auto;
+            padding: 40px;
+            max-width: 600px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        h2 {
+            color: #263b55;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        button {
+            background: #18a879;
+            color: white;
+            border: none;
+            padding: 13px 30px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #12845e;
+        }
+
+        footer {
+            background: #263b55;
+            color: white;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Voila-Bin</h1>
+        <p style="color:white; margin:10px 0 0;">
+            Welcome to Voila-Bin
+        </p>
+    </header>
+
+    <div class="container">
+        <h2>Hello, Welcome!</h2>
+
+        <p>
+            Discover a simple and smart digital experience
+            with Voila-Bin.
+        </p>
+
+        <button onclick="showMessage()">
+            Get Started
+        </button>
+    </div>
+
+    <footer>
+        <p style="color:white; margin:0;">
+            © 2026 Voila-Bin | All Rights Reserved
+        </p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to Voila-Bin!");
+        }
+    </script>
+
+</body>
 </html>
